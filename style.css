@@ -1,0 +1,10 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:#0c3b2e;color:#fff}
+nav{display:flex;justify-content:space-between;padding:15px 30px;background:#08281f}
+.hero{text-align:center;padding:120px 20px}
+.btn{background:#d4af37;color:#000;padding:12px 20px;text-decoration:none;border-radius:8px}
+h1,h2{color:#d4af37}
+ul{max-width:700px;margin:auto}
+li{padding:8px}
+.contact{text-align:center;padding:30px}
+a{color:#d4af37}
